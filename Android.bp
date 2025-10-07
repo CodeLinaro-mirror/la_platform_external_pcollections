@@ -1,0 +1,18 @@
+package {
+    default_applicable_licenses: ["external_pcollections_license"],
+}
+
+license {
+    name: "external_pcollections_license",
+    visibility: ["//visibility:private"],
+    license_kinds: ["SPDX-license-identifier-MIT"],
+    license_text: ["LICENSE"],
+}
+
+java_library_host {
+    name: "pcollections",
+    defaults: ["error_prone_dependency_defaults"],
+    srcs: ["src/main/java/**/*.java"],
+    exclude_srcs: ["src/main/java/module-info.java"],
+    visibility: ["//external/error_prone"],
+}

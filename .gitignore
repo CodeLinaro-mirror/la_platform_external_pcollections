@@ -1,0 +1,12 @@
+gradle.properties
+
+out
+build
+target/
+.idea
+.gradle
+*.iml
+/.classpath
+/.project
+/.settings/
+/bin/
